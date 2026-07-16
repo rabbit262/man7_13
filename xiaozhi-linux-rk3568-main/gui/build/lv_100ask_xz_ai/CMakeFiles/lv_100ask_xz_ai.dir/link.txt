@@ -1,0 +1,2 @@
+/opt/atk-dlrk356x-toolchain/usr/bin/aarch64-buildroot-linux-gnu-ar qc liblv_100ask_xz_ai.a  CMakeFiles/lv_100ask_xz_ai.dir/src/cJSON.c.o CMakeFiles/lv_100ask_xz_ai.dir/src/ipc_udp.c.o CMakeFiles/lv_100ask_xz_ai.dir/src/lv_100ask_xz_ai_main.c.o CMakeFiles/lv_100ask_xz_ai.dir/src/ui_system.c.o
+/opt/atk-dlrk356x-toolchain/usr/bin/aarch64-buildroot-linux-gnu-ranlib liblv_100ask_xz_ai.a
